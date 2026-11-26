@@ -25,12 +25,12 @@
 <main>
 <p class="lang"><a href="privacy-policy.ru.html">Русский</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">RATD: Arena Defense (Android, com.zatogames.ratd) · Zato Games<br>Revision: November 25, 2026</p>
+<p class="meta">RATD: Arena Defense (Android, com.zatogames.ratd) · Zato Games<br>Revision: November 26, 2026</p>
 
 <h2>1. Summary</h2>
 <ul>
-  <li>The game has no user accounts. We do not ask for your name, email address, phone number, contacts, photos or location.</li>
-  <li>Your progress and settings are stored on your device.</li>
+  <li>Versions with an Account menu offer optional Google sign-in. You can play solo as a guest.</li>
+  <li>Guest progress stays on the device. Signing in also saves your progress to Firebase.</li>
   <li>For online co-op, the app connects to our game server (in the current version the server is not yet running). The server receives your connection's IP address only to deliver match data and does not write it to its logs.</li>
   <li>The Android version shows ads through the Yandex Mobile Ads SDK, which sends data to Yandex (see section 5).</li>
   <li>We do not sell data.</li>
@@ -47,8 +47,14 @@
   <li>interface language, sound on/off, music and effects volume;</li>
   <li>your choice about personalized ads and the time a full-screen ad was last shown after a match (used to show those ads no more than once every 10 minutes).</li>
 </ul>
-<p>This data is not sent to us. Co-op games are not saved. If Android backup is turned on, the system may include app data in a backup stored in your Google account under Google's rules; we have no access to that backup.</p>
+<p>In guest mode these data stay on your device. Co-op games are not saved. If Android backup is turned on, the system may include app data in a backup stored in your Google account under Google's rules; we have no access to that backup.</p>
 <p>You can delete this data by clearing the app's data in Android settings or by uninstalling the game.</p>
+
+<h3>Firebase saves and the leaderboard</h3>
+<p>Google may also supply your display name and a link to your profile picture during sign-in. Firebase Authentication processes the IP address of sign-in requests to protect accounts against abuse. The leaderboard shows a game tag and score.</p>
+<p>If you sign in with Google, Firebase Authentication assigns a RATD account identifier and processes Google profile data, including your email address. The game stores campaign stars, personal best, ranking score and your unfinished solo game in Cloud Firestore so you can restore progress on another device. Your save is accessible to your account. Other signed-in players can view top scores and player tags on the leaderboard.</p>
+<h3 id="account-deletion">Delete your RATD account</h3>
+<p>Open Account in the game and choose Request account deletion, or email <a href="mailto:alexxx.8.94@gmail.com?subject=RATD%20account%20deletion">RATD support</a> from the address you used to sign in. After verifying ownership, we delete your RATD account, cloud save, progress and leaderboard entry. You can clear local data in Android settings.</p>
 
 <h2>4. Co-op play</h2>
 <h3>Online through our server</h3>
@@ -68,7 +74,7 @@
 
 <h2>5. Advertising (Yandex)</h2>
 <p>In the Android version, a full-screen ad may be shown after a completed match when you return to the main menu, no more than once every 10 minutes. You can also choose to watch a rewarded ad to remove an ability (up to 3 times per match); this is always optional. Ads are not shown on their own during a battle. Ads are provided by the Yandex Mobile Ads SDK from Yandex, which includes AppMetrica components.</p>
-<p><strong>Your choice.</strong> The first time you open the game, it asks whether you allow personalized ads. If you allow them, Yandex may choose ads using the advertising ID and device data. If you don't, you still see ads, but Yandex is told that consent to personalized ads has not been given. Pressing Back on that screen counts as "Don't allow". You can change your choice at any time in Settings → Personalized ads. No ads are requested before you answer.</p>
+<p><strong>Your choice.</strong> Selecting OK on the welcome screen enables ad personalization and the sharing of gameplay statistics described in section 6. The close icon dismisses the notice with both options disabled, and the game can then request ordinary ads. When personalization is enabled, Yandex may choose ads using the advertising ID and device data. You can change your choice in Settings → Personalized ads. Versions with a separate personalization prompt also offer this choice on first launch. The game keeps your choice when you update.</p>
 <p>According to Yandex, the SDK may collect device identifiers (for example, the advertising ID, if the app has the corresponding permission) and send them to Yandex, together with your IP address and technical device information needed to load ads. Yandex uses this data to display ads, manage ad targeting and measure ad performance. Yandex states that SDK data is sent over HTTPS/TLS.</p>
 <p>In the current version, the game:</p>
 <ul>
@@ -95,7 +101,7 @@
 <h2>9. Your choices</h2>
 <ul>
   <li>On-device data: clear the app's data or uninstall the game.</li>
-  <li>Data on our server is deleted automatically after the match (section 4); there are no accounts to delete.</li>
+  <li>To delete your RATD account and cloud progress, follow the <a href="#account-deletion">account deletion instructions</a>. Temporary co-op match data expires separately as described in section 4.</li>
   <li>Personalized ads: change the choice in Settings → Personalized ads.</li>
   <li>Gameplay statistics: in versions with this feature, use Settings → Statistics.</li>
   <li>Data processed by Yandex: reset your advertising ID in Android settings and use the options described in the Yandex policy.</li>
